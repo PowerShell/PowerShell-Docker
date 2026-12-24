@@ -54,7 +54,7 @@ The three folders are:
 - `preview` - Images for the current preview release of PowerShell Core.
 - `community-stable` - Images for the current release of PowerShell Core that are not officially supported.
 
-Under each of these, will be a folder for each image.
+Under each of these, there will be a folder for each image.
 The name of the folder will be the name of the image in the build system, but does not translate into anything in docker.
 For example, the `stable` Ubuntu 16.04 image is in `release/stable/ubuntu16.04`.
 In this folder, there are 4 items:

@@ -44,7 +44,7 @@ $ docker pull pshorg/powershellcommunity
   * Dockerfile: [/release/community-stable/parrot/docker/Dockerfile][parrotsec-linux-stable-dockerfile]
   * Example: `docker pull pshorg/powershellcommunity:parrotsec-latest`
 
-* **[Photon Linux][parrotsec-linux-uri]**
+* **[Photon Linux][photon-linux-uri]**
   * Tags: `photon-2.0` , `6.1.1-photon-2.0`
   * Dockerfile: [/release/community-stable/photon/docker/Dockerfile][photon-linux-stable-dockerfile]
   * Example: `docker pull pshorg/powershellcommunity:photon-2.0`
