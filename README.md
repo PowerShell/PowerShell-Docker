@@ -29,7 +29,7 @@ The Dockerfiles in the community folder were contributed by the community and ar
 
 ## Examples
 
-To run PowerShell from using a container:
+To run PowerShell using a container:
 
 ```sh
 $ docker run -it mcr.microsoft.com/powershell
@@ -92,7 +92,7 @@ License: By requesting and using the Container OS Image for Windows containers, 
 
 By default, PowerShell collects the OS description and the version of PowerShell (equivalent to `$PSVersionTable.OS` and `$PSVersionTable.GitCommitId`) using [Application Insights](https://azure.microsoft.com/en-us/services/application-insights/).
 To opt-out of sending telemetry, create an environment variable called `POWERSHELL_TELEMETRY_OPTOUT` set to a value of `1` before starting PowerShell from the installed location.
-The telemetry we collect fall under the [Microsoft Privacy Statement](https://privacy.microsoft.com/en-us/privacystatement/).
+The telemetry we collect falls under the [Microsoft Privacy Statement](https://privacy.microsoft.com/en-us/privacystatement/).
 
 ## Governance
 
